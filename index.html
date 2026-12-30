@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCAA Top 50 Agent Profiles (Kally BD Ltd. #1)</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #16202a;
+      --muted: #5a6b7c;
+      --border: #dfe6ee;
+      --accent: #0f4c81;
+      --gold-bg: #fff8e6;
+      --gold-border: #d9a024;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 28px 18px 48px;
+    }
+    .container { max-width: 1220px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #0f4c81, #1b6ca8);
+      color: #fff;
+      padding: 26px 28px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(15, 76, 129, 0.16);
+    }
+    header h1 { font-size: 1.65rem; margin-bottom: 6px; }
+    header p { opacity: 0.92; font-size: 0.95rem; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .search-box {
+      flex: 1 1 320px;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: var(--surface);
+    }
+    .count { font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(16, 24, 40, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card.featured {
+      background: var(--gold-bg);
+      border: 2px solid var(--gold-border);
+      box-shadow: 0 6px 18px rgba(217, 160, 36, 0.18);
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; }
+    .rank { font-weight: 800; color: var(--accent); font-size: 1rem; }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e8f1f8;
+      color: var(--accent);
+    }
+    .badge.pinned { background: var(--gold-border); color: #fff; }
+    .agent-name { font-size: 1.08rem; font-weight: 700; }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 12px;
+      font-size: 0.85rem;
+    }
+    .meta-grid .full { grid-column: 1 / -1; }
+    .label { display: block; color: var(--muted); font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .val { font-weight: 600; word-break: break-word; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>DCAA Top 50 Agent Profiles</h1>
+      <p>Pinned No. 1: <strong>Kally (BD) Ltd.</strong> (Member ID: K-860479) &bull; Followed by 49 ranked DCAA members</p>
+    </header>
+    <div class="toolbar">
+      <input id="search" class="search-box" type="search" placeholder="Search by name, member code, contact, phone, or port license..." />
+      <div id="count" class="count">Showing 50 of 50 profiles</div>
+    </div>
+    <div id="grid" class="grid">
+      
+      <article class="card featured" data-name="kally (bd) ltd." data-code="k-860479" data-contact="md. nasir uddin (md)" data-licenses="air, icd, depz, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#1</span>
+          <span class="badge pinned">No. 1 Featured</span>
+        </div>
+        <h2 class="agent-name">Kally (BD) Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">K-860479</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Nasir Uddin (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01819231530">01819231530</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:nasirgls.kbl@gmail.com">nasirgls.kbl@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. m. enterprise ltd." data-code="a-900037" data-contact="humayun kabir (dir)" data-licenses="air, icd, depz, aepz, pan (5)">
+        <div class="card-top">
+          <span class="rank">#2</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. M. Enterprise Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-900037</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, AEPZ, PAN (5)</span></div>
+          <div><span class="label">Contact</span><span class="val">Humayun Kabir (Dir)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711638576">01711638576</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:amel.dhaka@gmail.com">amel.dhaka@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. akbar enterprise (pte.) ltd." data-code="a-850020" data-contact="khabir ahmed (dir)" data-licenses="air, icd, depz, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#3</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. Akbar Enterprise (Pte.) Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-850020</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Khabir Ahmed (Dir)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711820581">01711820581</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:akbardhaka@gmail.com">akbardhaka@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. r. trading" data-code="a-152052" data-contact="a. s. m. ashikur rahman (prop)" data-licenses="depz, air, pan, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#4</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. R. Trading</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-152052</span></div>
+          <div><span class="label">Licenses</span><span class="val">DEPZ, AIR, PAN, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">A. S. M. Ashikur Rahman (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01617127526">01617127526</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:romelsspace@gmail.com">romelsspace@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="al-meghna trading (pvt.) ltd." data-code="a-111438" data-contact="md. mamun haider (md)" data-licenses="air, depz, pan, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#5</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Al-Meghna Trading (Pvt.) Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-111438</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, DEPZ, PAN, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Mamun Haider (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711827840">01711827840</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:almeghnatradingp@gmail.com">almeghnatradingp@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="angel shipping ltd." data-code="a-950069" data-contact="mohammad shaifuddin (md)" data-licenses="air, icd, pan, depz (4)">
+        <div class="card-top">
+          <span class="rank">#6</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Angel Shipping Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-950069</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN, DEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Mohammad Shaifuddin (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711799297">01711799297</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:mshaifuddin@angelshippingbd.com">mshaifuddin@angelshippingbd.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arifa logistic limited" data-code="a-940400" data-contact="enamul hoque (md)" data-licenses="air, icd, depz, bijoy (4)">
+        <div class="card-top">
+          <span class="rank">#7</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arifa Logistic Limited</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-940400</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, BIJOY (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Enamul Hoque (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01713006842">01713006842</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:enamulhoque1960@yahoo.com">enamulhoque1960@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="asif international" data-code="a-010105" data-contact="syed aminur rahman (prop)" data-licenses="air, icd, depz, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#8</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Asif International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-010105</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Syed Aminur Rahman (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711890806">01711890806</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:info@aifs-bd.com">info@aifs-bd.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="atlantic traders" data-code="a-970084" data-contact="md. showkat ali (prop)" data-licenses="air, icd, pan, depz (4)">
+        <div class="card-top">
+          <span class="rank">#9</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Atlantic Traders</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-970084</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN, DEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Showkat Ali (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01819313506">01819313506</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:altantictraders11@gmail.com">altantictraders11@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="balaka traders" data-code="b-970167" data-contact="md. jamal uddin (prop)" data-licenses="air, icd, depz, aepz (4)">
+        <div class="card-top">
+          <span class="rank">#10</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Balaka Traders</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">B-970167</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, AEPZ (4)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Jamal Uddin (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01819223278">01819223278</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:balakatraders989@gmail.com">balakatraders989@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a & e international" data-code="a-141509" data-contact="bahadur bapari (prop)" data-licenses="depz, air, icd (3)">
+        <div class="card-top">
+          <span class="rank">#11</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A & E International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-141509</span></div>
+          <div><span class="label">Licenses</span><span class="val">DEPZ, AIR, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Bahadur Bapari (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711535566">01711535566</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:bbapari@gmail.com">bbapari@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. b. tarafder international" data-code="a-131463" data-contact="md. abdul barak tarafder (prop)" data-licenses="air, pangaon, icd (3)">
+        <div class="card-top">
+          <span class="rank">#12</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. B. Tarafder International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131463</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, Pangaon, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Abdul Barak Tarafder (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01847401025">01847401025</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:abtiinternational9@gmail.com">abtiinternational9@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. k. m. knit wear ltd." data-code="a-222095" data-contact="md. abdullah (md)" data-licenses="air, depz, aepz (3)">
+        <div class="card-top">
+          <span class="rank">#13</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. K. M. Knit Wear Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-222095</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, DEPZ, AEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Abdullah (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01920716249">01920716249</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:md@pacificbluejeans.com">md@pacificbluejeans.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. m. & sons" data-code="a-970075" data-contact="md. firoz alam (prop)" data-licenses="air, icd, pangaon (3)">
+        <div class="card-top">
+          <span class="rank">#14</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. M. & Sons</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-970075</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, Pangaon (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Firoz Alam (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711539959">01711539959</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:faamcorp@gmail.com">faamcorp@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. s. h. a enterprise" data-code="a-141826" data-contact="m. atiul hafiz saad (mp)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#15</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. S. H. A Enterprise</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-141826</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">M. Atiul Hafiz Saad (MP)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01726093955">01726093955</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:atiul21@gmail.com">atiul21@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="a. s. international" data-code="a-970089" data-contact="md. abu sayeed (prop)" data-licenses="air, icd, epz (3)">
+        <div class="card-top">
+          <span class="rank">#16</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">A. S. International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-970089</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, EPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Abu Sayeed (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711530053">01711530053</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:asintl.sayeed5@gmail.com">asintl.sayeed5@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="aareez enterprise ltd." data-code="a-142127" data-contact="md. mahabub alam (md)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#17</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Aareez Enterprise Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-142127</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Mahabub Alam (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01791400003">01791400003</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:shahjahan@dslgroupbd-com">shahjahan@dslgroupbd-com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="abdul haque & sons" data-code="a-880030" data-contact="md. emdadul haque (part)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#18</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Abdul Haque & Sons</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-880030</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Emdadul Haque (Part)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711369500">01711369500</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:abdulhaquesons@gmail.com">abdulhaquesons@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="abeda trading" data-code="a-141562" data-contact="a. s. m. ashraful alam (prop)" data-licenses="air, icd, aepz (3)">
+        <div class="card-top">
+          <span class="rank">#19</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Abeda Trading</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-141562</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, AEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">A. S. M. Ashraful Alam (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01732166594">01732166594</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:asrafulalam685@gmail.com">asrafulalam685@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="abm foysal enterprise" data-code="a-121342" data-contact="mohammad mokbul hossain (prop)" data-licenses="air, depz, pan (3)">
+        <div class="card-top">
+          <span class="rank">#20</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">ABM Foysal Enterprise</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-121342</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, DEPZ, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Mohammad Mokbul Hossain (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01712741867">01712741867</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:abmfaisal13@gmail.com">abmfaisal13@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="active logistic ltd." data-code="a-121337" data-contact="syed md. bakhtior (chair)" data-licenses="air, icd, pangaon, depz (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#21</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Active Logistic Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-121337</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, Pangaon, DEPZ (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Syed Md. Bakhtior (Chair)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01713006366">01713006366</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:admn@activelog.bd.com">admn@activelog.bd.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ad-dawn limited" data-code="a-830017" data-contact="shahed bin ali (md)" data-licenses="air, icd, epz (3)">
+        <div class="card-top">
+          <span class="rank">#22</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ad-Dawn Limited</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-830017</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, EPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Shahed Bin Ali (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01915800835">01915800835</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:ad_dawn_limited1984@yahoo.com">ad_dawn_limited1984@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="afrin enterprise" data-code="a-131604" data-contact="md. selim uddin (prop)" data-licenses="air, icd, pangaon (3)">
+        <div class="card-top">
+          <span class="rank">#23</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Afrin Enterprise</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131604</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, Pangaon (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Selim Uddin (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01720239174">01720239174</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:afrinenterprisedhk@gmail.com">afrinenterprisedhk@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="agradoot traders ltd." data-code="a-750013" data-contact="shantanu das (md)" data-licenses="air, icd, depz, pangaon (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#24</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Agradoot Traders Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-750013</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, Pangaon (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Shantanu Das (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711528220">01711528220</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:agradoot75@gmail.com">agradoot75@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ahmed logistics ltd." data-code="a-880432" data-contact="benjir ahmed (chair)" data-licenses="air, depz, pan (3)">
+        <div class="card-top">
+          <span class="rank">#25</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ahmed Logistics Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-880432</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, DEPZ, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Benjir Ahmed (Chair)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01737777719">01737777719</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:exportimportdhk@gmail.com">exportimportdhk@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ajk trading international" data-code="a-131678" data-contact="md. golam azam chowdhury (prop)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#26</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">AJK Trading International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131678</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Golam Azam Chowdhury (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711050005">01711050005</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alam14028@gmail.com">alam14028@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="akash corporation" data-code="a-910034" data-contact="sheikh md. millat hossain (prop)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#27</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Akash Corporation</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-910034</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Sheikh Md. Millat Hossain (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711696595">01711696595</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:akashcorporation@yahoo.com">akashcorporation@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="akash trade international" data-code="a-031115" data-contact="moslehuddin ahmed (prop)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#28</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Akash Trade International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-031115</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Moslehuddin Ahmed (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711725765">01711725765</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:akashtradectg2010@gmail.com">akashtradectg2010@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="alam enterprise" data-code="a-820006" data-contact="sha alam (prop)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#29</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Alam Enterprise</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-820006</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Sha Alam (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711547165">01711547165</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alamenterprise10@yahoo.com">alamenterprise10@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="alam trading international" data-code="a-910049" data-contact="shah alam (prop)" data-licenses="air, depz, icd (3)">
+        <div class="card-top">
+          <span class="rank">#30</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Alam Trading International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-910049</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, DEPZ, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Shah Alam (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01912205550">01912205550</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alamtrading20@gmail.com">alamtrading20@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="al-amin syndicate" data-code="a-980104" data-contact="al amin shawon (prop)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#31</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Al-Amin Syndicate</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-980104</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Al Amin Shawon (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01729611711">01729611711</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alaminsyndicatedhaka@gmail.com">alaminsyndicatedhaka@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="alauddin" data-code="a-910045" data-contact="md. alauddin (prop)" data-licenses="air, icd, depz, pan (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#32</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Alauddin</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-910045</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ, PAN (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Alauddin (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711827573">01711827573</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alauddincnf@gmail.com">alauddincnf@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="al-fattah agency" data-code="a-880028" data-contact="md. abdul fattah (prop)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#33</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Al-Fattah Agency</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-880028</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Abdul Fattah (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711526700">01711526700</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:fattah.agency@gmail.com">fattah.agency@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="al-rakib & co." data-code="a-031103" data-contact="md. rakibul islam (prop)" data-licenses="air, icd, pangaon (3)">
+        <div class="card-top">
+          <span class="rank">#34</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Al-Rakib & Co.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-031103</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, Pangaon (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Rakibul Islam (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01714045913">01714045913</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:rr_electro@yahoo.com">rr_electro@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ami international" data-code="a-910038" data-contact="kurban ali (prop)" data-licenses="air, icd, pangaon (3)">
+        <div class="card-top">
+          <span class="rank">#35</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ami International</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-910038</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, Pangaon (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Kurban Ali (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711531799">01711531799</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:alikorban479@gmail.com">alikorban479@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ample trading syndicate ltd." data-code="a-131723" data-contact="mohammad zakir hossain (md)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#36</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ample Trading Syndicate Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131723</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Mohammad Zakir Hossain (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711898181">01711898181</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:hosain_rt@yahoo.com">hosain_rt@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ananta denim technology ltd." data-code="a-151890" data-contact="sharif zahir (md)" data-licenses="air, aepz, pan (3)">
+        <div class="card-top">
+          <span class="rank">#37</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ananta Denim Technology Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-151890</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, AEPZ, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Sharif Zahir (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711561557">01711561557</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:sharif@anata-bd.com">sharif@anata-bd.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="anbe logistics ltd." data-code="a-151569" data-contact="syed anwar ahmed (md)" data-licenses="air, aepz, depz (3)">
+        <div class="card-top">
+          <span class="rank">#38</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">ANBE Logistics Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-151569</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, AEPZ, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Syed Anwar Ahmed (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01729262514">01729262514</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:a.ahmed@anbe-bd.com">a.ahmed@anbe-bd.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="angel freight systems" data-code="a-131393" data-contact="shyamol ronjon mondal (prop)" data-licenses="air, pangaon, icd (3)">
+        <div class="card-top">
+          <span class="rank">#39</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Angel Freight Systems</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131393</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, Pangaon, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Shyamol Ronjon Mondal (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711934412">01711934412</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:afs10shyamol@gmail.com">afs10shyamol@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="anonna shipping ltd." data-code="a-121366" data-contact="abdul mannan miah (md)" data-licenses="depz, pan, icd (3)">
+        <div class="card-top">
+          <span class="rank">#40</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Anonna Shipping Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-121366</span></div>
+          <div><span class="label">Licenses</span><span class="val">DEPZ, PAN, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Abdul Mannan Miah (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01712270676">01712270676</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:anonnashippingltd@gmail.com">anonnashippingltd@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="aqkrih international ltd." data-code="a-990101" data-contact="abdul haque (md)" data-licenses="air, epz, icd, pan (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#41</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Aqkrih International Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-990101</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, EPZ, ICD, PAN (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Abdul Haque (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711526305">01711526305</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:aqkrih@yahoo.com">aqkrih@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arag trading co. ltd." data-code="a-020114" data-contact="nasiruddin chow. (md)" data-licenses="air, icd, pan (3)">
+        <div class="card-top">
+          <span class="rank">#42</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arag Trading Co. Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-020114</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Nasiruddin Chow. (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01817216390">01817216390</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:info.nasir86@yahoo.com">info.nasir86@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arfan freight solution ltd." data-code="a-141582" data-contact="mian ashique-e-mustafa (md)" data-licenses="depz, icd, air (3)">
+        <div class="card-top">
+          <span class="rank">#43</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arfan Freight Solution Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-141582</span></div>
+          <div><span class="label">Licenses</span><span class="val">DEPZ, ICD, AIR (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Mian Ashique-E-Mustafa (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711560114">01711560114</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:general@skasgroup.net">general@skasgroup.net</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arfan trading ltd." data-code="a-920051" data-contact="mian ahmed kibria (md)" data-licenses="air, icd, depz (3)">
+        <div class="card-top">
+          <span class="rank">#44</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arfan Trading Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-920051</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, DEPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Mian Ahmed Kibria (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711560112">01711560112</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:info@samadsonsgroup.com">info@samadsonsgroup.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arminta zahir" data-code="a-131496" data-contact="a. b. m. zahirul kayum mazumder (prop)" data-licenses="air, pangaon, icd (3)">
+        <div class="card-top">
+          <span class="rank">#45</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arminta Zahir</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131496</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, Pangaon, ICD (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">A. B. M. Zahirul Kayum Mazumder (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01919106845">01919106845</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:zkbadal@gmail.com">zkbadal@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="arpan corporation" data-code="a-131505" data-contact="md. jahangir alam sarker (prop)" data-licenses="pangaon, icd, depz, air (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#46</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Arpan Corporation</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-131505</span></div>
+          <div><span class="label">Licenses</span><span class="val">Pangaon, ICD, DEPZ, AIR (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Jahangir Alam Sarker (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01873804137">01873804137</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:arpancorporation@gmail.com">arpancorporation@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ashraf enterprise" data-code="a-970078" data-contact="md. ashraf ali munshi (prop)" data-licenses="air, icd, pan, depz (3+ ports)">
+        <div class="card-top">
+          <span class="rank">#47</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ashraf Enterprise</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-970078</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, PAN, DEPZ (3+ ports)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Ashraf Ali Munshi (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01552433605">01552433605</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:ashraf.enterprise@yahoo.com">ashraf.enterprise@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="asia shipping lines ltd." data-code="a-920489" data-contact="shimul chandra paul (md)" data-licenses="air, icd (voter/rep)">
+        <div class="card-top">
+          <span class="rank">#48</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Asia Shipping Lines Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-920489</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD (Voter/Rep)</span></div>
+          <div><span class="label">Contact</span><span class="val">Shimul Chandra Paul (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711722845">01711722845</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:asia84sl@gmail.com">asia84sl@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="asian trading company" data-code="a-970087" data-contact="md. ali akbar (prop)" data-licenses="air, icd, epz (3)">
+        <div class="card-top">
+          <span class="rank">#49</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Asian Trading Company</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-970087</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD, EPZ (3)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Ali Akbar (Prop)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01714088945">01714088945</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:asian.akbar@yahoo.com">asian.akbar@yahoo.com</a></span></div>
+        </div>
+      </article>
+    
+      <article class="card" data-name="ava enterprise ltd." data-code="a-041157" data-contact="md. moshiur rahman (md)" data-licenses="air, icd (voter)">
+        <div class="card-top">
+          <span class="rank">#50</span>
+          <span class="badge">DCAA Member</span>
+        </div>
+        <h2 class="agent-name">Ava Enterprise Ltd.</h2>
+        <div class="meta-grid">
+          <div><span class="label">Member Code</span><span class="val">A-041157</span></div>
+          <div><span class="label">Licenses</span><span class="val">AIR, ICD (Voter)</span></div>
+          <div><span class="label">Contact</span><span class="val">Md. Moshiur Rahman (MD)</span></div>
+          <div><span class="label">Phone</span><span class="val"><a href="tel:01711560845">01711560845</a></span></div>
+          <div class="full"><span class="label">Email</span><span class="val"><a href="mailto:rafsuntradeinternational@gmail.com">rafsuntradeinternational@gmail.com</a></span></div>
+        </div>
+      </article>
+    
+    </div>
+  </div>
+  <script>
+    const input = document.getElementById('search');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const count = document.getElementById('count');
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const hay = [card.dataset.name, card.dataset.code, card.dataset.contact, card.dataset.licenses, card.textContent.toLowerCase()].join(' ');
+        const match = !q || hay.includes(q);
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      count.textContent = `Showing ${visible} of ${cards.length} profiles`;
+    });
+  </script>
+</body>
+</html>
